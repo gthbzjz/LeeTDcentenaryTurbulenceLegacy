@@ -886,10 +886,11 @@ function serveStatic(req, res, pathname) {
       return;
     }
     const ext = path.extname(resolved).toLowerCase();
+    const revalidate = ext === '.html' || ext === '.css' || ext === '.js';
     res.writeHead(200, {
       'Content-Type': MIME[ext] || 'application/octet-stream',
       'Content-Length': st.size,
-      'Cache-Control': ext === '.html' ? 'no-cache' : 'public, max-age=3600'
+      'Cache-Control': revalidate ? 'no-cache' : 'public, max-age=3600'
     });
     if (req.method === 'HEAD') {
       res.end();
