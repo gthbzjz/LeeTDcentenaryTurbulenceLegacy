@@ -522,6 +522,37 @@ button {
   color: rgba(247, 244, 238, 0.48);
 }
 
+.hero-dates-dot {
+  margin: 0 0.4em;
+  opacity: 0.6;
+}
+
+.hero-org-link {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 0.28em;
+  text-decoration-thickness: 1px;
+  letter-spacing: 0.08em;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.hero-org-link:hover,
+.hero-org-link:focus-visible {
+  color: #fff6dd;
+  opacity: 0.95;
+}
+
+.hero-note {
+  position: relative;
+  z-index: 2;
+  max-width: 860px;
+  margin: 28px auto 0;
+  font-size: 0.9rem;
+  line-height: 1.95;
+  text-align: left;
+  color: rgba(247, 244, 238, 0.66);
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
