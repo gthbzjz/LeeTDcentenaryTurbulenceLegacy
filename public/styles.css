@@ -913,7 +913,7 @@ button {
 
 .timeline-body p {
   margin: 0;
-  max-width: 72ch;
+  max-width: 96%;
   font-size: 0.9rem;
   line-height: 1.9;
   color: #4b5866;
